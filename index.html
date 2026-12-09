@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyHub — Student Study Resources</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="brand">
+        <h1>StudyHub</h1>
+        <p class="tagline">Practical methods, tools, and schedules for university students</p>
+      </div>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#techniques">Techniques</a></li>
+          <li><a href="#tools">Free Tools</a></li>
+          <li><a href="#schedule">Study Schedule</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" class="btn" type="button" aria-label="Toggle dark mode">
+        Dark Mode
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Section 1: Study Techniques -->
+    <section id="techniques" class="card-section">
+      <h2>1. Proven Study Techniques</h2>
+      <p>
+        Passive rereading rarely sticks. Use evidence-backed methods that force your brain to
+        retrieve and organize information actively.
+      </p>
+      <div class="grid">
+        <article class="card">
+          <h3>Active Recall</h3>
+          <p>
+            Close your notes after reading a chapter and write down everything you remember.
+            Check what you missed and focus your next session on those gaps.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Spaced Repetition</h3>
+          <p>
+            Review material at increasing intervals—Day 1, Day 3, Day 7, and Day 14—to move
+            concepts from short-term to long-term memory.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Pomodoro Technique</h3>
+          <p>
+            Work with full focus for 25 minutes, then take a 5-minute break. After four cycles,
+            take a longer 20-minute recharge break.
+          </p>
+        </article>
+      </div>
+
+      <div class="tips-wrapper">
+        <button id="toggle-tips" class="btn btn-secondary" type="button" aria-expanded="false">
+          Show Exam-Week Tips
+        </button>
+        <div id="exam-tips" class="tips-box hidden">
+          <h3>Exam-Week Quick Checklist</h3>
+          <ul>
+            <li>Practice with past papers under timed conditions at least 3 days before the exam.</li>
+            <li>Prioritize 7–8 hours of sleep; memory consolidation happens during deep sleep.</li>
+            <li>Teach a difficult topic out loud to a friend (or an empty room) to expose weak spots.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Recommended Free Tools -->
+    <section id="tools" class="card-section">
+      <h2>2. Recommended Free Tools</h2>
+      <p>Lightweight software to organize notes, flashcards, and coding assignments.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Anki</h3>
+          <p>Open-source flashcard app with built-in spaced repetition for formulas, terms, and definitions.</p>
+        </article>
+        <article class="card">
+          <h3>Obsidian</h3>
+          <p>Local Markdown note-taking app that links related lecture notes into a personal knowledge graph.</p>
+        </article>
+        <article class="card">
+          <h3>MIT OpenCourseWare</h3>
+          <p>Free university-level lecture notes, problem sets, and exams across computer science and math.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Sample Weekly Study Schedule -->
+    <section id="schedule" class="card-section">
+      <h2>3. Sample Weekly Study Block</h2>
+      <p>A balanced weekly template designed to avoid last-minute cramming.</p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Focus Area</th>
+              <th>Suggested Block</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday – Tuesday</td>
+              <td>Review new lecture notes &amp; create flashcards</td>
+              <td>1.5 hours / evening</td>
+            </tr>
+            <tr>
+              <td>Wednesday – Thursday</td>
+              <td>Lab assignments &amp; problem sets</td>
+              <td>2 hours / evening</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>Active recall quiz on the week's topics</td>
+              <td>1 hour</td>
+            </tr>
+            <tr>
+              <td>Weekend</td>
+              <td>Catch-up, group study, and rest</td>
+              <td>2 hours flexible</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>CS181L Task 1 — Student Study Resources | Built by RollNo</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
